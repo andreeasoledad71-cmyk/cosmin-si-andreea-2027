@@ -1,0 +1,882 @@
+
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Cosmin & Andreea | 31.07.2027</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+    <main class="intro">
+
+        <p class="subtitle">SAVE THE DATE</p>
+
+        <h1>Cosmin & Andreea</h1>
+
+        <p class="wedding-date">
+            31 · 07 · 2027
+        </p>
+
+        <div class="decorative-line"></div>
+
+        <!-- Plicul virtual -->
+
+        <div class="envelope" id="envelope">
+
+            <div class="letter">
+
+                <p class="letter-subtitle">
+                    Împreună pentru totdeauna
+                </p>
+
+                <h2>Cosmin & Andreea</h2>
+
+                <p>31 iulie 2027</p>
+
+            </div>
+
+            <div class="front"></div>
+
+            <div class="flap"></div>
+
+            <div class="seal">C&A</div>
+
+        </div>
+
+        <!-- Butonul de deschidere -->
+
+        <button id="openButton"
+                aria-expanded="false">
+
+            Deschide invitația
+
+        </button>
+
+        <p class="footer-text">
+
+            Povestea noastră de iubire continuă...
+
+        </p>
+
+        <span class="heart">♡</span>
+
+    </main>
+
+
+<!-- INVITATIA PRINCIPALA -->
+
+<div id="invitation" hidden>
+
+    <!-- VIDEO CINEMATIC -->
+
+    <section class="video-hero">
+
+       <video id="weddingVideo"
+       loop
+       playsinline
+       preload="auto">
+
+            <source src="videos/noi.mp4"
+                    type="video/mp4">
+
+        </video>
+
+        <div class="video-overlay"></div>
+
+        <div class="hero-content">
+
+            <p class="hero-subtitle">
+                NE CĂSĂTORIM
+            </p>
+
+            <h2>Cosmin &amp; Andreea</h2>
+
+            <div class="hero-line"></div>
+
+            <p class="hero-date">
+                31 · 07 · 2027
+            </p>
+
+        </div>
+
+        <a href="#welcome" class="scroll-down">
+
+            <span>Descoperă povestea noastră</span>
+
+            <span class="arrow">↓</span>
+
+        </a>
+
+    </section>
+
+    <!-- MESAJUL DE BUN VENIT -->
+
+    <section class="welcome-section" id="welcome">
+
+        <p class="section-label">
+            O POVESTE DE IUBIRE
+        </p>
+
+        <h2>Împreună pentru totdeauna</h2>
+
+        <div class="ornament">━━━━ ♡ ━━━━</div>
+
+        <p class="welcome-text">
+
+            Din iubire, cu bucurie și cu emoție,
+            vă invităm să ne fiți alături
+            în cea mai frumoasă zi
+            din povestea noastră.
+
+        </p>
+
+        <p class="signature">
+            Cosmin &amp; Andreea
+        </p>
+
+    </section>
+
+    <!-- NUMARATOARE INVERSA -->
+
+    <section class="countdown-section">
+
+        <p class="section-label">
+            SAVE THE DATE
+        </p>
+
+        <h2>Până la marele DA</h2>
+
+        <div class="countdown">
+
+            <div>
+                <span id="days">00</span>
+                <small>Zile</small>
+            </div>
+
+            <div>
+                <span id="hours">00</span>
+                <small>Ore</small>
+            </div>
+
+            <div>
+                <span id="minutes">00</span>
+                <small>Minute</small>
+            </div>
+
+            <div>
+                <span id="seconds">00</span>
+                <small>Secunde</small>
+            </div>
+
+        </div>
+
+        <p class="countdown-date">
+            31 iulie 2027
+        </p>
+
+    </section>
+
+</div>
+
+
+
+<!-- SECTIUNEA PARINTI SI NASI -->
+
+<section class="family-section">
+
+    <div class="family-ornament">
+        ━━━━ ♡ ━━━━
+    </div>
+
+    <p class="family-intro">
+        Cu dragoste în suflet și cu binecuvântarea
+    </p>
+
+    <h2>Părinților noștri</h2>
+
+    <div class="family-grid">
+
+        <!-- PARINTII MIRELUI -->
+
+        <div class="family-person">
+
+            <p class="family-label">
+                Părinții mirelui
+            </p>
+
+            <h3>
+                George și Raveca
+                <br>
+                Fetti
+            </h3>
+
+        </div>
+
+        <!-- PARINTII MIRESEI -->
+
+        <div class="family-person">
+
+            <p class="family-label">
+                Părinții miresei
+            </p>
+
+            <h3>
+                Viorel și
+                <span class="in-memoriam">Lăcrămioara</span>
+                <br>
+                Stolniceanu
+            </h3>
+
+        </div>
+
+    </div>
+
+    <div class="family-ornament">
+        ━━━━ ❦ ━━━━
+    </div>
+
+    <p class="family-intro">
+        Și călăuziți de cei care ne vor fi alături
+        pe drumul vieții
+    </p>
+
+    <h2>Nașii noștri</h2>
+
+    <div class="family-grid">
+
+        <!-- PRIMA PERECHE DE NASI -->
+
+        <div class="family-person">
+
+            <h3>
+                Ionuț și Nadia
+                <br>
+                Girigan
+            </h3>
+
+        </div>
+
+        <!-- A DOUA PERECHE DE NASI -->
+
+        <div class="family-person">
+
+            <h3>
+                Sergiu și Adina
+                <br>
+                Lazar
+            </h3>
+
+        </div>
+
+    </div>
+
+    <div class="family-ornament">
+        ━━━━ ♡ ━━━━
+    </div>
+
+    <p class="family-ending">
+        Vă invităm să ne fiți alături în cea mai
+        frumoasă zi a poveștii noastre de iubire.
+    </p>
+
+</section>
+
+<!-- FINAL SECTIUNE PARINTI SI NASI -->
+
+
+
+<!-- SECTIUNEA PROGRAMUL NUNTII -->
+
+<section class="schedule-section">
+
+    <p class="schedule-date">
+        SÂMBĂTĂ · 31.07.2027
+    </p>
+
+    <h2>Programul nunții</h2>
+
+    <div class="schedule-ornament">
+        ━━━━ ♡ ━━━━
+    </div>
+
+    <p class="schedule-intro">
+        Vă invităm să ne fiți alături în fiecare
+        moment special al acestei zile.
+    </p>
+
+    <div class="schedule-timeline">
+
+        <!-- CUNUNIA CIVILA -->
+
+        <article class="schedule-event">
+
+            <div class="schedule-icon">
+
+                <svg viewBox="0 0 64 64"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5"
+                     aria-hidden="true">
+
+                    <circle cx="23" cy="36" r="13"/>
+                    <circle cx="41" cy="36" r="13"/>
+
+                    <path d="M17 23 L23 14 L29 23"/>
+                    <path d="M17 23 H29"/>
+                    <path d="M23 7 V11"/>
+                    <path d="M11 13 L14 16"/>
+                    <path d="M35 13 L32 16"/>
+
+                </svg>
+
+            </div>
+
+            <p class="schedule-time">15:30</p>
+
+            <h3>Cununia civilă</h3>
+
+            <p class="schedule-location">
+                Primaria Macea
+            </p>
+
+            <p class="schedule-address">
+                Județul Arad
+            </p>
+
+            <a class="schedule-map"
+               href="https://www.google.com/maps/search/?api=1&amp;query=Primaria+Macea+Arad+Romania"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5"
+                     aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/>
+                    <circle cx="12" cy="10" r="2.5"/>
+                </svg>
+
+                Vezi locația
+
+            </a>
+
+        </article>
+
+        <div class="schedule-line"></div>
+
+        <!-- CUNUNIA RELIGIOASA -->
+
+        <article class="schedule-event">
+
+            <div class="schedule-icon">
+
+                <svg viewBox="0 0 64 64"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <path d="M32 5 V17 M26 11 H38"/>
+                    <path d="M20 29 L32 17 L44 29"/>
+                    <path d="M23 26 V55 H41 V26"/>
+                    <path d="M23 35 L8 44 V55 H23"/>
+                    <path d="M41 35 L56 44 V55 H41"/>
+                    <path d="M28 55 V44 Q32 36 36 44 V55"/>
+                    <circle cx="32" cy="30" r="3"/>
+
+                </svg>
+
+            </div>
+
+            <p class="schedule-time">17:00</p>
+
+            <h3>Cununia religioasă</h3>
+
+            <p class="schedule-location">
+                Catedrala Arhiepiscopala
+                <br>
+                „Sfanta Treime”
+            </p>
+
+            <p class="schedule-address">
+                Arad
+            </p>
+
+            <a class="schedule-map"
+               href="https://www.google.com/maps/search/?api=1&amp;query=Catedrala+Arhiepiscopala+Sfanta+Treime+Arad+Romania"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5"
+                     aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/>
+                    <circle cx="12" cy="10" r="2.5"/>
+                </svg>
+
+                Vezi locația
+
+            </a>
+
+        </article>
+
+        <div class="schedule-line"></div>
+
+        <!-- PETRECEREA DE NUNTA -->
+
+        <article class="schedule-event">
+
+            <div class="schedule-icon">
+
+                <svg viewBox="0 0 64 64"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5"
+                     stroke-linecap="round"
+                     aria-hidden="true">
+
+                    <g transform="rotate(-18 22 32)">
+                        <path d="M14 9 H30 L28 28 Q22 40 16 28 Z"/>
+                        <path d="M22 35 V53 M14 53 H30"/>
+                        <path d="M16 21 H28"/>
+                    </g>
+
+                    <g transform="rotate(18 42 32)">
+                        <path d="M34 9 H50 L48 28 Q42 40 36 28 Z"/>
+                        <path d="M42 35 V53 M34 53 H50"/>
+                        <path d="M36 21 H48"/>
+                    </g>
+
+                    <path d="M32 3 V7 M25 3 L27 7 M39 3 L37 7"/>
+
+                </svg>
+
+            </div>
+
+            <p class="schedule-time">19:00</p>
+
+            <h3>Petrecerea de nuntă</h3>
+
+            <p class="schedule-location">
+                Hera Events
+            </p>
+
+            <p class="schedule-address">
+                Zimandu Nou
+            </p>
+
+            <a class="schedule-map"
+               href="https://www.google.com/maps/search/?api=1&amp;query=Hera+Events+Zimandu+Nou+Romania"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5"
+                     aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/>
+                    <circle cx="12" cy="10" r="2.5"/>
+                </svg>
+
+                Vezi locația
+
+            </a>
+
+        </article>
+
+    </div>
+
+    <div class="schedule-ornament">
+        ━━━━ ♡ ━━━━
+    </div>
+
+    <p class="schedule-ending">
+        Să sărbătorim iubirea!
+    </p>
+
+</section>
+
+<!-- FINAL SECTIUNE PROGRAMUL NUNTII -->
+
+
+
+<!-- SECTIUNEA GALERIE FOTO -->
+
+<section class="gallery-section">
+
+    <p class="gallery-subtitle">
+        COSMIN &amp; ANDREEA
+    </p>
+
+    <h2>Povestea noastră</h2>
+
+    <div class="gallery-ornament">
+        ━━━━ ♡ ━━━━
+    </div>
+
+    <p class="gallery-intro">
+        Fiecare fotografie păstrează o amintire,
+        fiecare amintire spune o poveste.
+        Iar povestea noastră abia începe...
+    </p>
+
+    <div class="gallery-grid">
+
+        <button class="gallery-item" type="button"
+                aria-label="Deschide fotografia 1">
+            <img src="images/poza1.jpg"
+                 alt="Andreea și Cosmin - fotografia 1"
+                 loading="lazy">
+            <span class="gallery-zoom">+</span>
+        </button>
+
+        <button class="gallery-item" type="button"
+                aria-label="Deschide fotografia 2">
+            <img src="images/poza2.jpg"
+                 alt="Andreea și Cosmin - fotografia 2"
+                 loading="lazy">
+            <span class="gallery-zoom">+</span>
+        </button>
+
+        <button class="gallery-item" type="button"
+                aria-label="Deschide fotografia 3">
+            <img src="images/poza3.jpg"
+                 alt="Andreea și Cosmin - fotografia 3"
+                 loading="lazy">
+            <span class="gallery-zoom">+</span>
+        </button>
+
+        <button class="gallery-item" type="button"
+                aria-label="Deschide fotografia 4">
+            <img src="images/poza4.jpg"
+                 alt="Andreea și Cosmin - fotografia 4"
+                 loading="lazy">
+            <span class="gallery-zoom">+</span>
+        </button>
+
+        <button class="gallery-item" type="button"
+                aria-label="Deschide fotografia 5">
+            <img src="images/poza5.jpg"
+                 alt="Andreea și Cosmin - fotografia 5"
+                 loading="lazy">
+            <span class="gallery-zoom">+</span>
+        </button>
+
+        <button class="gallery-item" type="button"
+                aria-label="Deschide fotografia 6">
+            <img src="images/poza6.jpg"
+                 alt="Andreea și Cosmin - fotografia 6"
+                 loading="lazy">
+            <span class="gallery-zoom">+</span>
+        </button>
+
+    </div>
+
+    <div class="gallery-ornament">
+        ━━━━ ♡ ━━━━
+    </div>
+
+    <p class="gallery-ending">
+        Noi doi, pentru totdeauna.
+    </p>
+
+    <p class="gallery-date">
+        31.07.2027
+    </p>
+
+</section>
+
+<!-- FOTOGRAFII PE TOT ECRANUL -->
+
+<dialog class="photo-lightbox" id="photoLightbox"
+        aria-label="Galerie foto">
+
+    <button class="lightbox-close"
+            id="lightboxClose"
+            type="button"
+            aria-label="Închide fotografia">
+        &times;
+    </button>
+
+    <button class="lightbox-prev"
+            id="lightboxPrev"
+            type="button"
+            aria-label="Fotografia anterioară">
+        &#10094;
+    </button>
+
+    <img id="lightboxImage" alt="">
+
+    <button class="lightbox-next"
+            id="lightboxNext"
+            type="button"
+            aria-label="Fotografia următoare">
+        &#10095;
+    </button>
+
+    <p id="lightboxCounter"></p>
+
+</dialog>
+
+<!-- FINAL SECTIUNE GALERIE FOTO -->
+
+
+
+
+<!-- SECTIUNEA RSVP -->
+
+<section class="rsvp-section" id="rsvp">
+
+    <p class="rsvp-subtitle">Confirmare prezențǎ
+    </p>
+
+    <h2>Ne vei fi alături?</h2>
+
+    <div class="rsvp-ornament">━━━━ ♡ ━━━━</div>
+
+    <p class="rsvp-intro">
+        Bucuria noastră va fi deplină dacă veți
+        fi alături de noi în această zi specială.
+    </p>
+
+    <p class="rsvp-deadline">
+        Vă rugăm să confirmați prezența până la
+        <strong>1 iulie 2027</strong>
+    </p>
+
+    <form id="rsvpForm" class="rsvp-form">
+
+        <label for="guestName">Nume și prenume *</label>
+
+        <input type="text"
+               id="guestName"
+               name="nume"
+               placeholder="Numele tău complet"
+               autocomplete="name"
+               maxlength="150"
+               required>
+
+        <label for="guestPhone">Număr de telefon</label>
+
+        <input type="tel"
+               id="guestPhone"
+               name="telefon"
+               placeholder="07xx xxx xxx"
+               autocomplete="tel"
+               maxlength="30">
+
+        <fieldset>
+
+            <legend>Vei participa la nunta noastră? *</legend>
+
+            <label class="rsvp-radio">
+                <input type="radio"
+                       name="participare"
+                       value="Da"
+                       required>
+                Da, cu mare drag!
+            </label>
+
+            <label class="rsvp-radio">
+                <input type="radio"
+                       name="participare"
+                       value="Nu">
+                Din păcate, nu pot participa.
+            </label>
+
+        </fieldset>
+
+        <div id="rsvpGuestDetails" hidden>
+
+            <div class="rsvp-columns">
+
+                <div>
+                    <label for="rsvpAdults">Număr de adulți</label>
+
+                    <input type="number"
+                           id="rsvpAdults"
+                           name="adulti"
+                           min="1"
+                           max="20"
+                           value="1">
+                </div>
+
+                <div>
+                    <label for="rsvpChildren">Număr de copii</label>
+
+                    <input type="number"
+                           id="rsvpChildren"
+                           name="copii"
+                           min="0"
+                           max="20"
+                           value="0">
+                </div>
+
+            </div>
+
+            <fieldset>
+
+                <legend>Preferințe meniu</legend>
+
+                <label class="rsvp-radio">
+                    <input type="radio"
+                           name="meniu"
+                           value="Meniu traditional"
+                           checked>
+                    Meniu tradițional
+                </label>
+
+                <label class="rsvp-radio">
+                    <input type="radio"
+                           name="meniu"
+                           value="Alte preferinte">
+                    Alte preferințe
+                </label>
+
+            </fieldset>
+
+            <div id="rsvpOtherMenu" hidden>
+
+                <label for="menuDetails">
+                    Precizează preferințele tale
+                </label>
+
+                <textarea id="menuDetails"
+                          name="preferinte"
+                          rows="3"
+                          maxlength="500"
+                          placeholder="Precizează meniurile dorite și numărul acestora..."></textarea>
+
+            </div>
+
+        </div>
+
+        <label for="guestMessage">Mesaj pentru miri</label>
+
+        <textarea id="guestMessage"
+                  name="mesaj"
+                  rows="4"
+                  maxlength="1000"
+                  placeholder="Lasă-ne câteva gânduri frumoase..."></textarea>
+
+        <p class="rsvp-privacy">
+            Datele completate vor fi folosite de miri
+            pentru organizarea nunții.
+        </p>
+
+        <button type="submit" id="rsvpSubmit">
+            Trimite confirmarea
+        </button>
+
+        <p id="rsvpStatus" role="status"
+           aria-live="polite"></p>
+
+    </form>
+
+    <div id="rsvpSuccess" class="rsvp-success" hidden>
+
+        <div class="rsvp-heart">♡</div>
+
+        <h3>Îți mulțumim!</h3>
+
+        <p>Răspunsul tău a fost înregistrat.</p>
+
+    </div>
+
+    <div class="rsvp-ornament">━━━━ ♡ ━━━━</div>
+
+    <p class="rsvp-love">Cu drag,</p>
+
+    <p class="rsvp-signature">Cosmin și Andreea</p>
+
+    <p class="rsvp-date">31.07.2027</p>
+
+</section>
+
+<!-- FINAL SECTIUNE RSVP -->
+
+<!-- SECTIUNEA FINALA -->
+
+<section class="final-section">
+
+    <div class="final-ornament">
+        ───── ❦ ─────
+    </div>
+
+    <p class="final-subtitle">
+        ÎMPREUNĂ, PENTRU TOTDEAUNA
+    </p>
+
+    <h2>Vă așteptăm cu drag!</h2>
+
+    <p class="final-message">
+        Cele mai frumoase momente ale vieții
+        sunt cele trăite alături de oamenii dragi.
+    </p>
+
+    <p class="final-message">
+        Vă mulțumim că faceți parte din povestea
+        noastră și abia așteptăm să scriem
+        împreună amintiri de neuitat.
+    </p>
+
+    <div class="final-ornament">
+        ───── ❦ ─────
+    </div>
+
+    <p class="final-love">
+        Cu toată dragostea,
+    </p>
+
+    <div class="final-signature">
+        Cosmin și Andreea
+    </div>
+
+    <p class="final-date">
+        31 · 07 · 2027
+    </p>
+
+    <div class="final-heart">
+        ♥
+    </div>
+
+    <button type="button" id="backToTop"
+        class="back-to-top">
+
+        ↑ Înapoi la început
+
+    </button>
+
+</section>
+
+<!-- FINAL SECTIUNE FINALA -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
